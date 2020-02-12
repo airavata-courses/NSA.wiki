@@ -37,6 +37,11 @@ Then Execute
 
          pip3 install -r ./requirements.txt
 
+You need to install pyart in a special way using below commands:
+
+         python3 /pyart-master/setup.py build
+         python3 /pyart-master/setup.py install --user
+
 Then run
 
          python3 postprocessing.py
