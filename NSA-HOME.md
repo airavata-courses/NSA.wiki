@@ -6,6 +6,25 @@ The project will be addressed in various stages and below are the links for each
 
 # Quick Links
 
+
+**Our Technology Stack**
+
+UI: ReactJS
+
+API-Gateway: Java
+
+Microservices: Java, Python, NodeJS
+
+Database: MYSQL, MongoDB
+
+Stream Processing: Kafka
+
+**User Experience**
+
+User can register and log into the system.
+User interface to accept selected Month, Day, Year and Radar.
+User must be able to get the plots describing the Reflectivity for weather forecast.
+
 [Assignment 1 :  Installation guide](https://github.com/airavata-courses/NSA/wiki/Task---Assignment1)
 
 # Questions or need help?
