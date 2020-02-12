@@ -12,7 +12,34 @@ this should create a kafka broker listening on localhost:9092
 
 ## 2. Data Retrieval Service
 
+Each micro service should run on a different terminal. 
+This service data-retrieval is in python. Install python from [here](https://www.python.org/downloads/). Go to this folder using cd command.
+
+         cd data-retrieval
+
+Then Execute
+
+         ./requirements.txt
+
+Then run
+
+         python3 dataretrieval.py
+
+
 ## 3. Post Processing Service
+
+Open a different terminal to run this service. 
+This service postprocessing is in python. Install python from [here](https://www.python.org/downloads/). Go to this folder using cd command.
+
+         cd postprocessing
+
+Then Execute
+
+         ./requirements.txt
+
+Then run
+
+         python3 postprocessing.py
 
 ## 4. Session management:
 
