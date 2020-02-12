@@ -2,11 +2,11 @@
 
 This wiki is the main source of documentation for developers working with this project.
 
-You can clone our project using below command:
+You can clone our project using the command below:
 ```
 git clone https://github.com/airavata-courses/NSA.git
 ```
-We will be using below ports in out application. They are:
+We will be using the following ports in our application. They are:
 - 8081 : api-gateway
 - 8082 : user-management
 - 3000 : UI
@@ -53,7 +53,7 @@ Then Execute
 ```
 pip3 install -r ./requirements.txt
 ```
-You need to install pyart in a special way using below commands:
+You need to install pyart in a special way using the commands below:
 ```
 python3 /pyart-master/setup.py build
 python3 /pyart-master/setup.py install --user
@@ -103,7 +103,7 @@ npm start
 Database Setup :
 Install MYSQL database from [here](https://www.mysql.com/downloads/)
 
-Create database using below command:
+Create database using the command below:
 ```
 CREATE DATABASE newdb;
 ```
@@ -129,7 +129,7 @@ localhost:3000
 
 ## 7. API Gateway Service
 
-Run the API-Gateway-Service jar file using below command. It is in the root folder of our project.
+Run the API-Gateway-Service jar file using the command below. It is in the root folder of our project.
 ```
 api_gateway.jar
 ```
