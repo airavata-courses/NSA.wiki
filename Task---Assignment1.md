@@ -19,7 +19,7 @@ This service data-retrieval is in python. Install python from [here](https://www
 
 Then Execute
 
-         ./requirements.txt
+         pip3 install -r ./requirements.txt
 
 Then run
 
@@ -35,7 +35,7 @@ This service postprocessing is in python. Install python from [here](https://www
 
 Then Execute
 
-         ./requirements.txt
+         pip3 install -r ./requirements.txt
 
 Then run
 
