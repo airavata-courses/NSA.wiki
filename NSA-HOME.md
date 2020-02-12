@@ -33,7 +33,9 @@ Learn more about **How It Works** and **How To Use**.
 
 Contact us for any issues or contributions.
 
-[Aniruddha Patil](anpatil@iu.edu]
+[Aniruddha Patil](anpatil@iu.edu)
+
 [Nikita Bafna](nibafna@iu.edu)
+
 [Shivali Jejurkar](sjejurka@iu.edu)
 
