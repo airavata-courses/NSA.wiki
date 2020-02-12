@@ -84,23 +84,25 @@ https://docs.mongodb.com/manual/administration/install-community/
 
 ## 5. User Management
 
-1. Run the User-management-service jar file 
+Run the User-management-service jar file 
 
-         java -jar userservice.jar
+         java -jar user_management.jar
 
 ## 6. User Interface Service
 
-1. Navigate to nwp_ui folder.
+Navigate to nwp_ui folder using cd.
 
-2. Run the command: 
+Run the below commands
 
         npm install --save-dev
         npm start
 
-3. Go to the browser hit localhost:3000
+3. Go to the browser and hit
+
+        localhost:3000
 
 ## 7. API Gateway Service
-1. Run the API-Gateway-Service jar file.
 
+Run the API-Gateway-Service jar file using below command. It is in the root folder of our project.
 
-
+        api_gateway.jar
