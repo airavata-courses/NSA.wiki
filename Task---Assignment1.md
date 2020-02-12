@@ -2,6 +2,10 @@
 
 This wiki is the main source of documentation for developers working with this project.
 
+You can clone our project using below command:
+
+        https://github.com/airavata-courses/NSA.git
+
 ## 1. Kafka and Zookeper server setup
 
 Start Kafka and Zookeper servers by running the command
