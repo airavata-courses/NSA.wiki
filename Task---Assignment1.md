@@ -4,9 +4,10 @@ This wiki is the main source of documentation for developers working with this p
 
 You can clone our project using below command:
 
-        https://github.com/airavata-courses/NSA.git
+        git clone https://github.com/airavata-courses/NSA.git
 
 ## 1. Kafka and Zookeper server setup
+For Kafka, we would need JDK. To install JDK on your system, you can refer [here](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)
 
 Start Kafka and Zookeper servers by running the command
 
