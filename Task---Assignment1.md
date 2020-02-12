@@ -10,8 +10,11 @@ Start Kafka and Zookeper servers by running the command
 
 this should create a kafka broker listening on localhost:9092
 
+## 2. Data Retrieval Service
 
-## 2. Session management:
+## 3. Post Processing Service
+
+## 4. Session management:
 
 ### Mongo DB setup:
 
@@ -41,3 +44,5 @@ https://docs.mongodb.com/manual/administration/install-community/
         npm install nodemon --save-dev
         npm install uuid
         npm start
+
+## 5. User Management
