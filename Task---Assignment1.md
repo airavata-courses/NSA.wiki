@@ -6,6 +6,16 @@ You can clone our project using below command:
 
         git clone https://github.com/airavata-courses/NSA.git
 
+We will be using below ports in out application. They are:
+
+         8081 : api-gateway
+         8082 : user-management
+         3000 : UI
+         9092 : Kafka broker
+         3036 : MySQL
+        27017 : MongoDB
+
+
 ## 1. Kafka and Zookeper server setup
 For Kafka, we would need JDK. To install JDK on your system, you can refer [here](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)
 
@@ -84,7 +94,15 @@ https://docs.mongodb.com/manual/administration/install-community/
 
 ## 5. User Management
 
+Database Setup :
+Install MYSQL database from [here](https://www.mysql.com/downloads/)
+
+Create database using below command:
+
+         CREATE DATABASE newdb;
+
 Run the User-management-service jar file 
+
 
          java -jar user_management.jar
 
