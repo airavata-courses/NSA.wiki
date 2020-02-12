@@ -1,11 +1,11 @@
-### Welcome to the NSA wiki! Wait! What?
+# Welcome to the NSA wiki! 
 
 This wiki is the main source of documentation for developers working with this project.
 
 
-### Session management:
+## Session management:
 
-## Mongo DB setup:
+### Mongo DB setup:
 
 1. Install MongoDB from official website based on your OS
 https://docs.mongodb.com/manual/administration/install-community/
@@ -18,7 +18,7 @@ https://docs.mongodb.com/manual/administration/install-community/
 	show dbs
 
 
-## Service setup:
+### Service setup:
 
 1. Install Nodejs and npm package (can be installed from https://nodejs.org/en/ any version greater than 9. Follow the instructions to download nodejs and npm)
 
@@ -29,8 +29,4 @@ https://docs.mongodb.com/manual/administration/install-community/
     npm install nodemon --save-dev
     npm install uuid
     npm start
-
-
-
-
 
