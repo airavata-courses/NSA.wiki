@@ -25,12 +25,11 @@ https://docs.mongodb.com/manual/administration/install-community/
 
 2. Go to session-management folder:
 
-     cd session-management
+      cd session-management
 
 3.  And run below commands:
-    
-     npm install
-     npm install nodemon --save-dev
-     npm install uuid
-     npm start
+      npm install
+      npm install nodemon --save-dev
+      npm install uuid
+      npm start
 
