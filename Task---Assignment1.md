@@ -2,8 +2,16 @@
 
 This wiki is the main source of documentation for developers working with this project.
 
+## 1. Kafka and Zookeper server setup
 
-## Session management:
+Start Kafka and Zookeper servers by running the command
+
+        docker-compose up -d
+
+this should create a kafka broker listening on localhost:9092
+
+
+## 2. Session management:
 
 ### Mongo DB setup:
 
