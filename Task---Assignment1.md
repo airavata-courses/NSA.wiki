@@ -101,27 +101,26 @@ npm start
 ## 5. User Management
 
 Database Setup :
-Install MYSQL database from [here](https://www.mysql.com/downloads/)
+1. Install MYSQL database from [here](https://www.mysql.com/downloads/)
 
-Create database using the command below:
+2. Create database using the command below:
 ```
 CREATE DATABASE newdb;
 ```
-Run the User-management-service jar file 
+3. Run the User-management-service jar file 
 ```
 java -jar user_management.jar
 ```
 
 ## 6. User Interface Service
 
-Navigate to nwp_ui folder using cd.
+1. Navigate to nwp_ui folder using cd.
 
-Run the below commands
+2. Run the below commands
 ```
 npm install --save-dev
 npm start
 ```
-
 3. Go to the browser and hit
 ```
 localhost:3000
