@@ -17,18 +17,20 @@ https://docs.mongodb.com/manual/administration/install-community/
 
 3. To list if the database is created:
 
-	show dbs
-
+        show dbs
 
 ### Service setup:
 
 1. Install Nodejs and npm package (can be installed from https://nodejs.org/en/ any version greater than 9. Follow the instructions to download nodejs and npm)
 
-2. Go to session-management folder
+2. Go to session-management folder:
+
+     cd session-management
 
 3.  And run below commands:
-    npm install
-    npm install nodemon --save-dev
-    npm install uuid
-    npm start
+    
+     npm install
+     npm install nodemon --save-dev
+     npm install uuid
+     npm start
 
