@@ -15,9 +15,10 @@ We will be using the following ports in our application. They are:
 - 27017 : MongoDB
 
 ## 1. Kafka and Zookeper server setup
-For Kafka, we would need JDK. To install JDK on your system, you can refer [here]
+For Kafka, we would need JDK. To install JDK on your system, you can refer [here](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html).
+
 You would also need Docker and can be installed from [Docker](https://docs.docker.com/install/).
-(https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)
+
 
 Start Kafka and Zookeper servers by running the command
 ```
