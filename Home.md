@@ -11,10 +11,12 @@ This wiki is the main source of documentation for developers working with this p
 https://docs.mongodb.com/manual/administration/install-community/
 
 2. Once the setup is done, create database using command:
-	mongo>
-	use weather_prediction
+
+        mongo>
+        use weather_prediction
 
 3. To list if the database is created:
+
 	show dbs
 
 
