@@ -114,6 +114,11 @@ CREATE DATABASE newdb;
 ```
 java -jar user_management.jar
 ```
+If you get an error saying access denied to root@localhost.com then execute the command below:
+```
+sudo mysql -u root
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '';
+```
 
 ## 6. User Interface Service
 
