@@ -22,7 +22,7 @@ Stream Processing: Kafka
 **User Experience**
 
 User can register and log into the system.
-User interface to accept selected Month, Day, Year and Radar.
+User interface to accept date from calendar.
 User must be able to get the plots describing the Reflectivity for weather forecast.
 
 [Assignment 1 :  Installation guide](https://github.com/airavata-courses/NSA/wiki/Task---Assignment1)
