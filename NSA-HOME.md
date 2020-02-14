@@ -5,7 +5,8 @@ This wiki is the main source of documentation for developers working with this p
 The project will be addressed in various stages and below are the links for each stage.
 
 # Quick Links
-
+** System Architecture **
+![nsa_system_diagram (2)](https://user-images.githubusercontent.com/15905232/74502599-fab15d00-4ebb-11ea-8b61-5338612e653b.png)
 
 **Our Technology Stack**
 
@@ -35,3 +36,4 @@ Contact us for any issues or contributions.
 
 
 
+## 
