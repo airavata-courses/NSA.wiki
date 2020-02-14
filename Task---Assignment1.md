@@ -76,7 +76,7 @@ https://docs.mongodb.com/manual/administration/install-community/
 2. Once the setup is done, create database using command:
 ```
 mongo>
-use weather_prediction
+use user_session_history
 ```
 
 3. To list if the database is created:
