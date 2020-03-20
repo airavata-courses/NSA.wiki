@@ -31,7 +31,6 @@
 
 ## Flow
 
-Flow
 1. Git clone our repository
    `git clone -b assignment2 https://github.com/airavata-courses/NSA.git`
 2. Do a test commit on this folder
@@ -39,5 +38,9 @@ Flow
 4. If the test cases are passed, build the docker images and push to docker hub.
 5. Deployment of Kubernetes pods from docker hub
 
-Our Website is Deployed at : 
-http://149.165.170.202:31001/
+**Our Website is Deployed at : http://149.165.170.202:31001/**
+
+## Getting Started
+
+Link to install and setup VM on Openstack from scratch:
+
