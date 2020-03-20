@@ -31,4 +31,18 @@
 - Note you will need atleast 2 slave nodes and 1 master node to execute the following scripts. All the nodes should have Ubuntu 18.04 with at least 2GB RAM and 2 vCPUs each. 
 - Install ansible:
    `sudo apt install ansible`
+  Verify ansible is successfully installed:
+   `ansible --version`
+-In the downloaded folder, edit the hosts file and add the IPs of master and slave nodes as following:
+`[masters]
+master ansible_host=master_ip ansible_user=root
+
+[workers]
+worker1 ansible_host=worker_1_ip ansible_user=root
+worker2 ansible_host=worker_2_ip ansible_user=root
+
+[all:vars]
+ansible_python_interpreter=/usr/bin/python3`
+
+
 
