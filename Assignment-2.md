@@ -47,17 +47,17 @@
 
 - Perform all the following steps from the within the folder downloaded above.
 - Create a Non-Root User on All Remote Nodes by running the following command:
-    ## `ansible-playbook -i hosts initial.yml`
+    - `ansible-playbook -i hosts initial.yml`
 - Install Kubernetes dependencies by executing the following command:
-     `ansible-playbook -i hosts kube-dependencies.yml`
+    - `ansible-playbook -i hosts kube-dependencies.yml`
 - Set up the master node by executing the following command:
-      `ansible-playbook -i hosts master.yml`
+    - `ansible-playbook -i hosts master.yml`
 - Set up worker nodes by executing the following command:
-      `ansible-playbook -i hosts worker.yml`
+    - `ansible-playbook -i hosts worker.yml`
 - To verify if your cluster is successfully set up, execute the following command:
-      `ssh ubuntu@master_ip`
-     Then execute
-      `kubectl get nodes`
+    - `ssh ubuntu@master_ip`
+   Then execute
+     - `kubectl get nodes`
 
 
 
