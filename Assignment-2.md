@@ -52,6 +52,13 @@
     - `ansible-playbook -i hosts kube-dependencies.yml`
 - Set up the master node by executing the following command:
     - `ansible-playbook -i hosts master.yml`
+    - To check if the script worked successfully, ssh into the master using the following command:
+        `ssh ubuntu@master_ip`
+    - And then execute `kubectl get nodes`. You should get the following output if the above script ran successfully
+         ```
+        NAME      STATUS    ROLES     AGE       VERSION
+        master    Ready     master    1d        v1.14.0
+         ```
 - Set up worker nodes by executing the following command:
     - `ansible-playbook -i hosts worker.yml`
 - To verify if your cluster is successfully set up, execute the following command:
