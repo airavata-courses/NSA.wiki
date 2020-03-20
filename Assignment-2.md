@@ -42,7 +42,8 @@
     worker2 ansible_host=worker_2_ip ansible_user=root
 
     [all:vars]
-    ansible_python_interpreter=/usr/bin/python3```
+    ansible_python_interpreter=/usr/bin/python3
+  ```
 
 - Perform all the following steps from the within the folder downloaded above.
 - Create a Non-Root User on All Remote Nodes by running the following command:
