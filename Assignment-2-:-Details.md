@@ -1,4 +1,4 @@
-# Checklist of Assignment 2
+## Checklist of Assignment 2
 
 1. All our applications have been containerized using docker.
 2. The applications have been clusterized using Kubernetes for automatic deployment, scaling and management of containers.
@@ -29,3 +29,15 @@
 
       `https://www.travis-ci.org/`
 
+## Flow
+
+Flow
+1. Git clone our repository
+   `git clone -b assignment2 https://github.com/airavata-courses/NSA.git`
+2. Do a test commit on this folder
+3. Triggers Travis CI and runs the test cases for the services
+4. If the test cases are passed, build the docker images and push to docker hub.
+5. Deployment of Kubernetes pods from docker hub
+
+Our Website is Deployed at : 
+http://149.165.170.202:31001/
