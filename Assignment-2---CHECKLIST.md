@@ -1,0 +1,25 @@
+** Checklist of Assignment 2
+
+1. All our applications have been containerized using docker.
+2. The applications have been clusterized using Kubernetes for automatic deployment, scaling and management of containers.
+3. Deployment of system on JetStream using OpenStack.
+4. We have enabled CI/ CD pipeline using TravisCI for integration and deployment.
+5. Used JMeter and plotted graphs to evaluate scaling of our system.
+6. Addressed issues faced during Assignment 1.
+
+** Access details
+
+1. IP details of our cluster:
+
+nsa-kubs-master - 149.165.170.202
+nsa-kubs-slave1 - 149.165.170.186
+nsa-kubs-slave2 - 149.165.170.179
+
+2. Docker Hub:
+Docker ID : nibafna
+Docker Password : Nix@us04
+
+3. Travis CI:
+Can be accessed using your Git credentials using link below:
+https://www.travis-ci.org/
+
