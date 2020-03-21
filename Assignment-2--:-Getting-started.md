@@ -65,6 +65,13 @@
     - `ssh ubuntu@master_ip`
    Then execute
      - `kubectl get nodes`
+       ```
+       NAME      STATUS    ROLES     AGE       VERSION
+       master    Ready     master    1d        v1.14.0
+       worker1   Ready     <none>    1d        v1.14.0
+       worker2   Ready     <none>    1d        v1.14.0
+       ```
+
 
 
 
