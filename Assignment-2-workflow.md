@@ -1,1 +1,1 @@
-[https://github.com/airavata-courses/NSA/blob/master/gif/nsa_workflow.gif](nsa_workflow.gif)
+https://github.com/airavata-courses/NSA/blob/master/gif/nsa_workflow.gif
