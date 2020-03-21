@@ -54,6 +54,44 @@ We have captured the screenshots of Pods, services and deployments and how they 
 Jmeter results were run on 3 replicas: 1 3 and 5
 The results were captured [here](https://github.com/airavata-courses/NSA/wiki/JMeter-Tests)
 
+## Ports 
+You might need to open below ports
+22
+80
+443
+2181
+2888
+3002
+3036
+3888
+5002
+5003
+8080
+8081
+8082
+9092
+30016
+30462
+30586
+30718
+30781
+30824
+30907
+31001
+31002
+31005
+31006
+31009
+31020
+31036
+31083
+31156
+31291
+31448
+32001
+32450
+32745
+
 
 
 
