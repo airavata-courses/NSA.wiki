@@ -27,7 +27,7 @@
    `ssh -i <path_to_file>.pem ubuntu@<floating_ip>`
 
 # To create Kubernetes cluster:
-- Download the scripts from kubernetes_cluster branch.
+- Download the scripts from [kubernetes_cluster](https://github.com/airavata-courses/NSA/tree/kubernetes_cluster) branch.
 - Note you will need atleast 2 slave nodes and 1 master node to execute the following scripts. All the nodes should have Ubuntu 18.04 with at least 2GB RAM and 2 vCPUs each. 
 - Install ansible:
    `sudo apt install ansible`
