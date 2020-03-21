@@ -17,13 +17,7 @@
 
      `nsa-kubs-slave2 - 149.165.170.179`
 
-2. Docker Hub:
-
-     `Docker ID : nibafna`
-
-     `Docker Password : Nix@us04`
-
-3. Travis CI:
+2. Travis CI:
 
    Can be accessed using your Git credentials using link below:
 
