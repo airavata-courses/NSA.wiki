@@ -31,7 +31,9 @@
 ## Flow
 
 1. Git clone our repository
+
    `git clone -b assignment2 https://github.com/airavata-courses/NSA.git`
+
 2. Do a test commit on this folder
 3. Triggers Travis CI and runs the test cases for the services
 4. If the test cases are passed, build the docker images and push to docker hub.
