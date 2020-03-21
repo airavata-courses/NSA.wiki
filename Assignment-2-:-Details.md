@@ -17,6 +17,11 @@
 
      `nsa-kubs-slave2 - 149.165.170.179`
 
+   To login into master system use: (Public cloud-key is in our git branch assignment 2 if needed)
+
+     `ssh -i cloud-key.pub ubuntu@149.165.170.202`
+
+
 2. Travis CI:
 
    Can be accessed using your Git credentials using link below:
