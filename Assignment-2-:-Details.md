@@ -45,5 +45,15 @@
 
 Link to install and setup VM on Openstack from scratch: [Openstack](https://github.com/airavata-courses/NSA/wiki/Assignment-2---Getting-started)
 
+## Screenshots
+
+We have captured the screenshots of Pods, services and deployments and how they look [here](https://github.com/airavata-courses/NSA/wiki/Kubernetes-Clusters-:-Runtime)
+
+## Scaling using Jmeter
+
+Jmeter results were run on 3 replicas: 1 3 and 5
+The results were captured [here](https://github.com/airavata-courses/NSA/wiki/JMeter-Tests)
+
+
 
 
