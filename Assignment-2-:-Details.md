@@ -42,5 +42,7 @@
 
 ## Getting Started
 
-Link to install and setup VM on Openstack from scratch:
+Link to install and setup VM on Openstack from scratch: [Openstack](https://github.com/airavata-courses/NSA/wiki/Assignment-2---Getting-started)
+
+
 
