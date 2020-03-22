@@ -35,11 +35,16 @@
    `git clone -b assignment2 https://github.com/airavata-courses/NSA.git`
 
 2. Before doing a test commit, do a git clone of deployment_scripts branch as below on our master:
+
     `ssh cloud-key ubuntu@149.165.170.202`
+
     `mkdir scripts`
+
     `cd scripts`
+
     `git clone -b deployment_scripts https://github.com/airavata-courses/NSA.git`
-    `cp -R NSA/* ../../`
+
+    `cp -R NSA/* /home/ubuntu/`
 
 2. Do a test commit on this folder
 3. Triggers Travis CI and runs the test cases for the services
@@ -47,6 +52,16 @@
 5. Deployment of Kubernetes pods from docker hub
 
 **Our Website is Deployed at : http://149.165.170.202:31001/**
+
+## Feature branches
+
+CI/CD is also implemented on individual feature branches. You can do a test commit on individual branch given below:
+1. [feature/user-interface](https://github.com/airavata-courses/NSA/tree/feature/user-interface)
+2. [feature/user-management](https://github.com/airavata-courses/NSA/tree/feature/user-management)
+3. [feature/api-gateway](https://github.com/airavata-courses/NSA/tree/feature/api-gateway)
+4. [feature/data-retrieval](https://github.com/airavata-courses/NSA/tree/feature/data-retrieval)
+5. [feature/post-processing](https://github.com/airavata-courses/NSA/tree/feature/post-processing)
+6. [feature/session-management](https://github.com/airavata-courses/NSA/tree/feature/session-management)
 
 ## Getting Started
 
