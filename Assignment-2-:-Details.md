@@ -34,6 +34,13 @@
 
    `git clone -b assignment2 https://github.com/airavata-courses/NSA.git`
 
+2. Before doing a test commit, do a git clone of deployment_scripts branch as below on our master:
+    `ssh cloud-key ubuntu@149.165.170.202`
+    `mkdir scripts`
+    `cd scripts`
+    `git clone -b deployment_scripts https://github.com/airavata-courses/NSA.git`
+    `cp -R NSA/* ../../`
+
 2. Do a test commit on this folder
 3. Triggers Travis CI and runs the test cases for the services
 4. If the test cases are passed, build the docker images and push to docker hub.
