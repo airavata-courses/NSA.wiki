@@ -8,5 +8,17 @@ Currently, the file transfers through Airavata's Managed File Transfer (MFT) are
 ## Benefits to Community
 Any user or a set of users using Airavata requiring a regular backup/transfer of files would be benefited. This eliminates the need for the users to write their own scripts to schedule file transfers. If the functionality of scheduled file transfers is provided by Airavata, the overload in terms of redundant file transfers can be minimized. This will put the users to ease, conserve compute resources and save storage.
 ## Deliverables
-Wrappers around the existing file transfer such that file transfers are automated with little to no redundancy.
+A well-defined API that enables users to schedule file transfers.
 ## Plan
+### Phase 1
+- Scaffolding the existing implementation of Airavata's MFT for development purposes.
+- Designing an architecture for the scheduling module.
+- Defining APIs that would be exposed to the users, so that it can be integrated into the dashboard in the future.
+### Phase 2
+- Scheduling a single file transfer from a source to a destination.
+- Extending the single file transfer to a list of files and folders.
+### Phase 3
+- Extending the task of scheduling transfers to syncing entities.
+- Writing clear and concise documentation.
+- Extensive testing to ensure reliability.
+- Creating a pull request to [apache/airavata-mft](https://github.com/apache/airavata-mft)
