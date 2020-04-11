@@ -6,7 +6,10 @@
 - Aniruddha Patil
 
 ## Problem Statement
-Currently, the file transfers through Airavata's Managed File Transfer (MFT) are requested manually. We intend to automate these transfers.
+- Currently, the file transfers through Airavata's Managed File Transfer (MFT) are requested manually.
+- In order for a user to automate backups/file transfers, the user would have to write their own scripts.
+- This would result in the automation of file transfers becoming a grueling task for users, along with the use of unnecessary resources for potentially transferring unnecessary files.
+- We intend to automate these transfers so that this grueling task can be circumvented and unnecessary resource usage can be avoided.
 
 ## Benefits to Community
 Any user or a set of users using Airavata requiring a regular backup/transfer of files would be benefited. This eliminates the need for the users to write their own scripts to schedule file transfers. If the functionality of scheduled file transfers is provided by Airavata, the overload in terms of redundant file transfers can be minimized. This will put the users to ease, conserve compute resources and save storage.
