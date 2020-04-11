@@ -15,7 +15,7 @@ Any user or a set of users using Airavata requiring a regular backup/transfer of
 - A well-defined API that enables users to schedule file transfers. 
 - Email notification of file transfer status.
 
-## Plan
+## Implementation Plan
 ### Phase 1
 - Scaffolding the existing implementation of Airavata's MFT for development purposes.
 - Designing an architecture for the scheduling module.
