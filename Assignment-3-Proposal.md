@@ -5,7 +5,7 @@
 - Shivali Jejurkar
 - Aniruddha Patil
 
-## Synopsis
+## Problem Statement
 Currently, the file transfers through Airavata's Managed File Transfer (MFT) are requested manually. We intend to automate these transfers.
 
 ## Benefits to Community
