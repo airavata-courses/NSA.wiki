@@ -14,6 +14,10 @@
 ## Benefits to Community
 Any user or a set of users using Airavata requiring a regular backup/transfer of files would be benefited. This eliminates the need for the users to write their own scripts to schedule file transfers. If the functionality of scheduled file transfers is provided by Airavata, the overload in terms of redundant file transfers can be minimized. This will put the users to ease, conserve compute resources and save storage.
 
+## Use Case
+- A user specifies a list of files/folders to watch and a period of time for syncing them.
+- File Autotransfer is responsible for making these transfers and notifying the users about its status over mail.
+
 ## Deliverables
 - A well-defined API that enables users to schedule file transfers. 
 - Email notification of file transfer status.
