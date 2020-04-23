@@ -17,6 +17,7 @@ Any user or a set of users using Airavata requiring a regular backup/transfer of
 ## Use Case
 - A user specifies a list of files/folders to watch and a period of time for syncing them.
 - File Autotransfer is responsible for making these transfers and notifying the users about its status over mail.
+- An entity qualifies for auto-transfer if it has been newly created or modified (based on md5 checksum).
 
 ## Deliverables
 - A well-defined API that enables users to schedule file transfers. 
