@@ -5,7 +5,7 @@
 
 ## Problem Statement
 
-To understand and appreciate the architecture of the Apache Airavata MFT, we studied the transfer flows between protocols and how the different components of the system interacted with each other by setting up MFT in our local system. We then decided to implement new transport system for the below protocols.
+To understand and appreciate the architecture of the Apache Airavata MFT, we studied the transfer flow between protocols and how the different components of the system interacted with each other by setting up MFT in our local system. We then decided to extend our support to transport system for the below protocols.
 1. Google Drive
 2. One Drive
 
@@ -26,23 +26,28 @@ The communication about this can be found here:
 
 * After setting up the MFT in our local system, we first took a understanding of how the system works.
 * We understood the functionality of the components like Agent, Controller, Transport Mediator, Resource service and secret service.
-* We started discussion with Apache developer community and redefined our problem statement
+* We started discussion with Apache developer community and redefined our problem statement.
+* The developer community helped us with our questions that were raised and that helped in implementing our new proposal.
 
 ## Methodology:
 
 * We looked for the API provided by Google drive and One Drive, started discussion about their implementation with the Apache Developer community. 
 <br>[Airavata MFT- Gdrive transport implementation](https://www.mail-archive.com/dev@airavata.apache.org/msg12664.html)</br>
 <br>[Apache Airavata MFT - OneDrive transport implementation](https://www.mail-archive.com/dev@airavata.apache.org/msg12690.html)</br>
-* We forked the Apache Airavta MFT codebase and look at the previous contributions to the project to understand the changes required to integrate Google drive transport protocol.
+* We forked the Apache Airavta MFT codebase and look at the previous contributions to the project to understand the changes required to integrate Google drive and one drive transport protocol.
 * We understood the parameters needed by the client to transfer files to and from the transport storage provider.
-* We noted down all the places that needed changes.
+* We made a list of all the Java files that needed changes.
 
 ## Implementation:
 
+1. Google Drive
 * After having all the necessary details, we started our development.
 * For Secret Service, we decided to go ahead with Service account configuration as we needed to build a system to system application without the interference of a user.
-* We have documented how to setup this account which will help users to get started for their accounts.
 * For resource service, we checked how the files and folders are uploaded and downloaded and accordingly built our service.
+* Once the above mechanism was finalized, we added a new transport module to begin with the implementation for MetadataCollector, Sender and Receiver of the Google drive system.
+* We created proto files for the Secret and Resource service.
+* We then build the stub files to extend support for Google drive to make gRPC communication with the API service.
+* We have documented how to setup service account which will help users to get started for their accounts.
 <br> Documentation : [Google Drive Transport setup for MFT](https://docs.google.com/document/d/1ql3megjxd_4_t9ID23se9Lb8NFpY83e175XHoKYpYdg/edit) </br>
 <br>Mail thread : [Google drive : MFT Transport Account setup Review](https://www.mail-archive.com/dev@airavata.apache.org/msg12733.html) </br>
 
