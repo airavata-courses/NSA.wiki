@@ -13,14 +13,16 @@ To understand the architecture of Apache Airavata's Managed File Transfers, we s
 
 Our initial [Proposal](https://github.com/airavata-courses/NSA/wiki/Assignment-3-Proposal) was on contributing the feature of **Scheduling file transfers to Airavata's MFT**.
 
-We were considering delivering certain API endpoints that could easily be integrated into the dashboard in the future.
-We planned to build a scheduler and notification system outside of Apache Airavata MFT architecture, however it was expected to be integrated in the existing architecture.
-Given the complexity of the project and time constraint, we addressed this challenge with our Apache Airavata Community and decided to not go ahead with this plan.
+Our initial [proposal](https://github.com/airavata-courses/NSA/wiki/Assignment-3-Proposal) was regarding the contribution of **Scheduling file transfers to Airavata's MFT**.
 
-The communication about this can be found here:
-<br> [Apache Airavata MFT : File Autotransfer](https://www.mail-archive.com/dev@airavata.apache.org/msg12564.html) </br>
-<br> [Discussion - File Autotransfer](https://www.mail-archive.com/dev@airavata.apache.org/msg12642.html)
-<br> [Apache Airavata MFT: Dashboard for session history](https://www.mail-archive.com/dev@airavata.apache.org/msg12568.html) </br>
+We were considering delivering certain API endpoints such that they could easily be integrated into the dashboard in the future.
+We planned to build a scheduler and a notifier as modules leveraging the existing MFT architecture. However, upon discussions with the dev list, we realized that it was expected to be integrated in the existing architecture.
+Given the complexity of the project and the time constraint from our side, we addressed this challenge with our Apache Airavata Community and decided not to go ahead with this plan.
+
+The communication links about this can be found here:
+- [Apache Airavata MFT : File Autotransfer](https://www.mail-archive.com/dev@airavata.apache.org/msg12564.html)
+- [Discussion - File Autotransfer](https://www.mail-archive.com/dev@airavata.apache.org/msg12642.html)
+- [Apache Airavata MFT: Dashboard for session history](https://www.mail-archive.com/dev@airavata.apache.org/msg12568.html)
 
 ## Problem Statement Development:
 
