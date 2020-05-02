@@ -5,7 +5,7 @@
 
 ## Problem Statement
 
-To understand and appreciate the architecture of the Apache Airavata MFT, we studied the transfer flows between two protocols and how the different components of the system interacted with each other by setting up MFT in our local system. We then decided to implement new transport system for the below protocols.
+To understand and appreciate the architecture of the Apache Airavata MFT, we studied the transfer flows between protocols and how the different components of the system interacted with each other by setting up MFT in our local system. We then decided to implement new transport system for the below protocols.
 1. Google Drive
 2. One Drive
 
