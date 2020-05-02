@@ -11,8 +11,6 @@ To understand the architecture of Apache Airavata's Managed File Transfers, we s
 
 ## Differences from Initial Problem Statement
 
-Our initial [Proposal](https://github.com/airavata-courses/NSA/wiki/Assignment-3-Proposal) was on contributing the feature of **Scheduling file transfers to Airavata's MFT**.
-
 Our initial [proposal](https://github.com/airavata-courses/NSA/wiki/Assignment-3-Proposal) was regarding the contribution of **Scheduling file transfers to Airavata's MFT**.
 
 We were considering delivering certain API endpoints such that they could easily be integrated into the dashboard in the future.
