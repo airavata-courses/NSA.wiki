@@ -34,13 +34,14 @@ The communication about this can be found here:
 * We looked for the API provided by Google drive and One Drive, started discussion about their implementation with the Apache Developer community. 
 <br>[Airavata MFT- Gdrive transport implementation](https://www.mail-archive.com/dev@airavata.apache.org/msg12664.html)</br>
 <br>[Apache Airavata MFT - OneDrive transport implementation](https://www.mail-archive.com/dev@airavata.apache.org/msg12690.html)</br>
-* We forked the Apache Airavta MFT codebase and look at the previous contributions to the project to understand the changes required to integrate Google drive and one drive transport protocol.
+* We forked the Apache Airavta MFT codebase and looked at the previous contributions to the project to understand the changes required to integrate Google drive and one drive transport protocol.
 * We understood the parameters needed by the client to transfer files to and from the transport storage provider.
 * We made a list of all the Java files that needed changes.
 
 ## Implementation:
 
-1. Google Drive
+### 1. Google Drive
+
 * After having all the necessary details, we started our development.
 * For Secret Service, we decided to go ahead with Service account configuration as we needed to build a system to system application without the interference of a user.
 * For resource service, we checked how the files and folders are uploaded and downloaded and accordingly built our service.
@@ -51,7 +52,11 @@ The communication about this can be found here:
 <br> Documentation : [Google Drive Transport setup for MFT](https://docs.google.com/document/d/1ql3megjxd_4_t9ID23se9Lb8NFpY83e175XHoKYpYdg/edit) </br>
 <br>Mail thread : [Google drive : MFT Transport Account setup Review](https://www.mail-archive.com/dev@airavata.apache.org/msg12733.html) </br>
 
+### 2. One Drive
+
 ## Evaluation:
+
+* After the successful tests, we raised pull request to Apache Airavata : [Pull Request](https://github.com/apache/airavata-mft/pull/11)
 
 ## Conclusions and Outcomes
 
@@ -60,7 +65,7 @@ The communication about this can be found here:
 
 
 * Testing of transfer : insert link here
-* After the successful tests, we raised pull request to Apache Airavata : [Pull Request](https://github.com/apache/airavata-mft/pull/11)
+
 
 
 
