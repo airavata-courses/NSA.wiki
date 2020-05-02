@@ -24,10 +24,10 @@ The communication links about this can be found here:
 
 ## Problem Statement Development:
 
-* After setting up the MFT in our local system, we first took a understanding of how the system works.
-* We understood the functionality of the components like Agent, Controller, Transport Mediator, Resource service and secret service.
-* We started discussion with Apache developer community and redefined our problem statement.
-* The developer community helped us with our questions that were raised and that helped in implementing our new proposal.
+- After setting up MFT in our local system, we first got an understanding of how the system works.
+- We understood the functionalities of key components like Agent, Controller, Transport Mediator, Resource Service and Secret Service.
+- We started a discussion with the Apache developer community and redefined our problem statement.
+- The developer community helped us with our questions that were raised and that helped in implementing our new proposal.
 
 ## Methodology:
 
