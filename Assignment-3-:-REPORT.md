@@ -42,6 +42,6 @@ To understand and appreciate the architecture of the Apache Airavata MFT, we stu
 <br>Mail thread : [Google drive : MFT Transport Account setup Review](https://www.mail-archive.com/dev@airavata.apache.org/msg12733.html) </br>
 
 
-### Stage 1 : One Drive
+### Stage 2 : One Drive
 
 <br>[Apache Airavata MFT - OneDrive transport implementation](https://www.mail-archive.com/dev@airavata.apache.org/msg12690.html)</br>
