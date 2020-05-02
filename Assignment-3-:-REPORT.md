@@ -63,11 +63,3 @@ The communication about this can be found here:
 ## Team Member Contributions:
 
 
-
-* Testing of transfer : insert link here
-
-
-
-
-### Protocol 2 : One Drive
-
