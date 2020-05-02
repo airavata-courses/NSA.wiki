@@ -27,7 +27,7 @@ To understand and appreciate the architecture of the Apache Airavata MFT, we stu
 
 ## Implementation details
 
-### Stage 1 : Google Drive
+### Protocol 1 : Google Drive
 
 * After setting up the MFT in our local system, we first took a understanding of how the system works.
 * We understood the functionality of the components like Agent, Controller, Transport Mediator, Resource service and secret service.
@@ -41,7 +41,11 @@ To understand and appreciate the architecture of the Apache Airavata MFT, we stu
 <br> Documentation : [Google Drive Transport setup for MFT](https://docs.google.com/document/d/1ql3megjxd_4_t9ID23se9Lb8NFpY83e175XHoKYpYdg/edit) </br>
 <br>Mail thread : [Google drive : MFT Transport Account setup Review](https://www.mail-archive.com/dev@airavata.apache.org/msg12733.html) </br>
 
+* Testing of transfer : insert link here
+* After the successful tests, we raised pull request to Apache Airavata : [Pull Request](https://github.com/apache/airavata-mft/pull/11)
 
-### Stage 2 : One Drive
+
+
+### Protocol 2 : One Drive
 
 <br>[Apache Airavata MFT - OneDrive transport implementation](https://www.mail-archive.com/dev@airavata.apache.org/msg12690.html)</br>
