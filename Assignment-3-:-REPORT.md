@@ -3,8 +3,13 @@ Aniruddha Patil </br>
 <br> Nikita Bafna </br> 
 <br> Shivali Jejurkar </br> 
 
+## Problem Statement
 
-## Original Plan
+To understand and appreciate the architecture of the Apache Airavata MFT, we studied the transfer flows between two protocols and how the different components of the system interacted with each other by setting up MFT in our local system. We then decided to implement new transport system for the below protocols.
+1. Google Drive
+2. One Drive
+
+## Differences from Initial Problem Statement
 
 Our initial [Proposal](https://github.com/airavata-courses/NSA/wiki/Assignment-3-Proposal) was on contributing the feature of **Scheduling file transfers to Airavata's MFT**.
 
@@ -12,17 +17,11 @@ We were considering delivering certain API endpoints that could easily be integr
 We planned to build a scheduler and notification system outside of Apache Airavata MFT architecture, however it was expected to be integrated in the existing architecture.
 Given the complexity of the project and time constraint, we addressed this challenge with our Apache Airavata Community and decided to not go ahead with this plan.
 
-
 The communication about this can be found here:
 <br> [Apache Airavata MFT : File Autotransfer](https://www.mail-archive.com/dev@airavata.apache.org/msg12564.html) </br>
 <br> [Discussion - File Autotransfer](https://www.mail-archive.com/dev@airavata.apache.org/msg12642.html)
 <br> [Apache Airavata MFT: Dashboard for session history](https://www.mail-archive.com/dev@airavata.apache.org/msg12568.html) </br>
 
-## Revised Plan
-
-To understand and appreciate the architecture of the Apache Airavata MFT, we studied the transfer flows between two protocols and how the different components of the system interacted with each other by setting up MFT in our local system. We then decided to implement new transport system for the below protocols.
-1. Google Drive
-2. One Drive
 
 
 ## Implementation details
