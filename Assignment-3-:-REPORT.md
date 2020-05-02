@@ -5,7 +5,7 @@
 
 ## Problem Statement
 
-To understand and appreciate the architecture of the Apache Airavata MFT, we studied the transfer flow between protocols and how the different components of the system interacted with each other by setting up MFT in our local system. We then decided to extend our support to transport system for the below protocols.
+To understand the architecture of Apache Airavata's Managed File Transfers, we studied the transfer flow between protocols and how the different components of the system interacted with each other. We did this by setting up MFT in our local systems. We then decided to extend the transport module with submodules for the following protocols:
 1. Google Drive
 2. One Drive
 
