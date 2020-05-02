@@ -1,7 +1,7 @@
 ## Team Members
-Aniruddha Patil </br>
-<br> Nikita Bafna </br> 
-<br> Shivali Jejurkar </br> 
+- Aniruddha Patil
+- Nikita Bafna
+- Shivali Jejurkar
 
 ## Problem Statement
 
