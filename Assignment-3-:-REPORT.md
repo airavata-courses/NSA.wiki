@@ -91,11 +91,7 @@ querying MS Graph and requires the usage of /users/{user_id} instead.
 2. Thus the enumeration of the files within a user's OneDrive cannot be done 
 with /me/drive/root/children like how MS Graph Explorer does it.
 
-We seem to be stuck at emulating queries that MS Graph Explorer does. The 
-reason this mail is so long is because wanted to give as much detail as 
-possible in order to help arrive at a solution, or atleast provide a list of 
-pointers to avoid trying the same methods. We would like to know how we can 
-approach this issue.
+We were unable to emulate queries that MS Graph Explorer does in the timeframe of this project, however we hope to be able to resolve this issue with the help of the Airavata Developer Community.
 
 ## Evaluation:
 
@@ -115,7 +111,7 @@ As an outcome, we got a great opportunity to work for a open source community, c
 
 All the team members were actively involved in the communication and development of the protocols. As it was a complex framework, each one of us equally divided our parts and were able to reach our goal. Links below will show you the commits made and the discussion with developer community.
 
-Google drive : [Pull Request](https://github.com/apache/airavata-mft/pull/11)
-<br> One Drive    : [Discussion](https://www.mail-archive.com/dev@airavata.apache.org/msg12690.html)</br>
+- Google drive : [Pull Request](https://github.com/apache/airavata-mft/pull/11)
+- One Drive    : [Discussion](https://www.mail-archive.com/dev@airavata.apache.org/msg12690.html)
 
 
