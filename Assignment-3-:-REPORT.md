@@ -51,6 +51,51 @@ The communication links about this can be found here:
 ### 2. One Drive
 - We created a scaffold for the OneDrive transport submodule in this [fork](https://github.com/aniruddhavpatil/airavata-mft/tree/develop)
 - We required the emulation of the Microsoft Graph Explorer by our transport submodule without an intermediate login screen.
+- The core logic implementing onedrive-transport depends on being able to 
+access OneDrive from Microsoft Graph.
+- Microsoft provides mainly two flows with which an authentication token can be 
+generated.
+- Regardless of which flow is chosen, all of Microsoft's documentation points 
+towards creating an Azure Active Directory (AAD) App on the Azure Portal.
+- We have tried creating an AAD app, provided the necessary permissions and 
+generated the relevant credentials for it.
+
+The two authentication flows are as follows:
+### 1. OAuth 2.0 authorization code grant flow
+
+We have investigated the following samples in order to be able to generate the 
+access token:
+1. Nuxeo’s [onedrive-java-client](https://github.com/nuxeo/onedrive-java-client).
+	- It does not provide a method to complete OAuth and obtain the access token.
+
+2. An unofficial third party client [onedrive-sdk-java](https://github.com/isac322/OneDrive-SDK-java).
+	- Requires spawning an intermediate browser window for authentication.
+
+3. [Microsoft's own Postman guide](https://docs.microsoft.com/en-us/graph/use-postman)
+	- Generated an authentication token, but we were unable to list our drive files  due to a license error (attempted license resolution addressed below)
+
+4. Azure Free Trial for [adding OneDrive to the AAD](https://stackoverflow.com/questions/46802055/tenant-does-not-have-a-spo-license)
+	- Assuming that the OneDrive service within the AAD was a paid one, we tried  enabling the provided Azure free subscription.
+	- We were not able to figure out why an added user within an AAD did not have  their own dedicated OneDrive.
+
+5. To circumvent the intermediate authentication step, we looked at the 
+[Implicit Grant Flow](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-implicit-grant-flow) and were unable to obtain an authentication token from  the /authorize endpoint despite having allowed the same in the AAD application.
+6. [MS Grah Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer) is able to make queries to OneDrive since it is 
+already a web application.
+
+### 2. OAuth 2.0 client credentials flow
+
+1. Using this flow grays out the possibility of using the /me alias for 
+querying MS Graph and requires the usage of /users/{user_id} instead.
+
+2. Thus the enumeration of the files within a user's OneDrive cannot be done 
+with /me/drive/root/children like how MS Graph Explorer does it.
+
+We seem to be stuck at emulating queries that MS Graph Explorer does. The 
+reason this mail is so long is because wanted to give as much detail as 
+possible in order to help arrive at a solution, or atleast provide a list of 
+pointers to avoid trying the same methods. We would like to know how we can 
+approach this issue.
 
 ## Evaluation:
 
