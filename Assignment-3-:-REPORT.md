@@ -57,7 +57,7 @@ The communication links about this can be found here:
 - We have tried creating an AAD app, provided the necessary permissions and generated the relevant credentials for it.
 
 The two authentication flows are as follows:
-### 1. OAuth 2.0 authorization code grant flow
+#### 1. OAuth 2.0 authorization code grant flow
 
 We have investigated the following samples in order to be able to generate the 
 access token:
@@ -79,7 +79,7 @@ access token:
 6. [MS Grah Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer) is able to make queries to OneDrive since it is 
 already a web application.
 
-### 2. OAuth 2.0 client credentials flow
+#### 2. OAuth 2.0 client credentials flow
 
 1. Using this flow grays out the possibility of using the /me alias for querying MS Graph and requires the usage of /users/{user_id} instead.
 
