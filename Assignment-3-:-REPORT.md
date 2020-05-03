@@ -1,7 +1,3 @@
-## Team Members
-- Aniruddha Patil
-- Nikita Bafna
-- Shivali Jejurkar
 
 ## Problem Statement
 
@@ -62,6 +58,19 @@ The communication links about this can be found here:
 
 ## Conclusions and Outcomes
 
+This project gave us a detailed understanding of architecture for Apache Airavata MFT. We also got to see how gRPC works and is used in the framework. With the knowledge we gained, we were able to implement Google Drive Protocol implementation which is currently under review by Apache developer community. We also did a lot of research on One drive API and all the details about it were shared with the community.
+As an outcome, we got a great opportunity to work for a open source community, communicate with like-minded developers and improve our skills with the feedback we received. 
+
 ## Team Member Contributions:
+
+### Team Members
+- Aniruddha Patil
+- Nikita Bafna
+- Shivali Jejurkar
+
+All the team members were actively involved in the communication and development of the protocols. As it was a complex framework, each one of us equally divided our parts and were able to reach our goal. Links below will show you the commits made and the discussion with developer community.
+
+Google drive : [Pull Request](https://github.com/apache/airavata-mft/pull/11)
+<br> One Drive    : [Discussion](https://www.mail-archive.com/dev@airavata.apache.org/msg12690.html)</br>
 
 
