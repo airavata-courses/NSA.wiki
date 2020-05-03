@@ -39,26 +39,22 @@ The communication links about this can be found here:
 ### 1. Google Drive
 
 * After having all the necessary details, we started our development.
-* For Secret Service, we decided to go ahead with Service account configuration as we needed to build a system to system application without the interference of a user.
+* For Secret Service, we decided to go ahead with the Service account configuration as we needed to build a system to system application without the interference of a user.
 * For resource service, we checked how the files and folders are uploaded and downloaded and accordingly built our service.
-* Once the above mechanism was finalized, we added a new transport module to begin with the implementation for MetadataCollector, Sender and Receiver of the Google drive system.
+* Once the above mechanism was finalized, we added a new transport module, to begin the implementation for MetadataCollector, Sender and Receiver of the Google drive system.
 * We created proto files for the Secret and Resource service.
 * We then build the stub files to extend support for Google drive to make gRPC communication with the API service.
-* We have documented how to setup service account which will help users to get started for their accounts.
+* We have documented how to set up a service account which will help users to get started for their accounts.
     - Documentation : [Google Drive Transport setup for MFT](https://docs.google.com/document/d/1ql3megjxd_4_t9ID23se9Lb8NFpY83e175XHoKYpYdg/edit)
-    - Mail thread : [Google drive : MFT Transport Account setup Review](https://www.mail-archive.com/dev@airavata.apache.org/msg12733.html)
+    - Mail thread : [Google drive: MFT Transport Account setup Review](https://www.mail-archive.com/dev@airavata.apache.org/msg12733.html)
 
 ### 2. One Drive
 - We created a scaffold for the OneDrive transport submodule in this [fork](https://github.com/aniruddhavpatil/airavata-mft/tree/develop)
 - We required the emulation of the Microsoft Graph Explorer by our transport submodule without an intermediate login screen.
-- The core logic implementing onedrive-transport depends on being able to 
-access OneDrive from Microsoft Graph.
-- Microsoft provides mainly two flows with which an authentication token can be 
-generated.
-- Regardless of which flow is chosen, all of Microsoft's documentation points 
-towards creating an Azure Active Directory (AAD) App on the Azure Portal.
-- We have tried creating an AAD app, provided the necessary permissions and 
-generated the relevant credentials for it.
+- The core logic implementing onedrive-transport depends on being able to access OneDrive from Microsoft Graph.
+- Microsoft provides mainly two flows with which an authentication token can be generated.
+- Regardless of which flow is chosen, all of Microsoft's documentation points towards creating an Azure Active Directory (AAD) App on the Azure Portal.
+- We have tried creating an AAD app, provided the necessary permissions and generated the relevant credentials for it.
 
 The two authentication flows are as follows:
 ### 1. OAuth 2.0 authorization code grant flow
@@ -75,32 +71,30 @@ access token:
 	- Generated an authentication token, but we were unable to list our drive files  due to a license error (attempted license resolution addressed below)
 
 4. Azure Free Trial for [adding OneDrive to the AAD](https://stackoverflow.com/questions/46802055/tenant-does-not-have-a-spo-license)
-	- Assuming that the OneDrive service within the AAD was a paid one, we tried  enabling the provided Azure free subscription.
-	- We were not able to figure out why an added user within an AAD did not have  their own dedicated OneDrive.
+	- Assuming that the OneDrive service within the AAD was a paid one, we tried enabling the provided Azure free subscription.
+	- We were not able to figure out why an added user within an AAD did not have their own dedicated OneDrive.
 
 5. To circumvent the intermediate authentication step, we looked at the 
-[Implicit Grant Flow](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-implicit-grant-flow) and were unable to obtain an authentication token from  the /authorize endpoint despite having allowed the same in the AAD application.
+[Implicit Grant Flow](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-implicit-grant-flow) and were unable to obtain an authentication token from the /authorize endpoint despite having allowed the same in the AAD application.
 6. [MS Grah Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer) is able to make queries to OneDrive since it is 
 already a web application.
 
 ### 2. OAuth 2.0 client credentials flow
 
-1. Using this flow grays out the possibility of using the /me alias for 
-querying MS Graph and requires the usage of /users/{user_id} instead.
+1. Using this flow grays out the possibility of using the /me alias for querying MS Graph and requires the usage of /users/{user_id} instead.
 
-2. Thus the enumeration of the files within a user's OneDrive cannot be done 
-with /me/drive/root/children like how MS Graph Explorer does it.
+2. Thus the enumeration of the files within a user's OneDrive cannot be done with /me/drive/root/children like how MS Graph Explorer does it.
 
-We were unable to emulate queries that MS Graph Explorer does in the timeframe of this project, however we hope to be able to resolve this issue with the help of the Airavata Developer Community.
+We were unable to emulate queries that MS Graph Explorer does in the timeframe of this project, however, we hope to be able to resolve this issue with the help of the Airavata Developer Community.
 
 ## Evaluation:
 
-We did thorough testing of our modules implemented with other protocols for eg Google drive to S3, S3 to Google Drive, Google drive to Local, Local to Google drive, Google drive to Google drive etc. We have captured the results of our tests here.
+We did thorough testing of our modules implemented with other protocols for eg Google drive to S3, S3 to Google Drive, Google Drive to Local, Local to Google drive, Google drive to Google drive, etc. We have captured the results of our tests here.
 
 ## Conclusions and Outcomes
 
-This project gave us a detailed understanding of architecture for Apache Airavata MFT. We also got to see how gRPC works and is used in the framework. With the knowledge we gained, we were able to implement Google Drive Protocol implementation which is currently under review by Apache developer community. We also did a lot of research on One drive API and all the details about it were shared with the community.
-As an outcome, we got a great opportunity to work for a open source community, communicate with like-minded developers and improve our skills with the feedback we received. 
+This project gave us a detailed understanding of architecture for Apache Airavata MFT. We also got to see how gRPC works and is used in the framework. With the knowledge we gained, we were able to implement Google Drive Protocol implementation which is currently under review by the Apache developer community. We also did a lot of research on One drive API and all the details about it were shared with the community.
+As an outcome, we got a great opportunity to work for an open-source community, communicate with like-minded developers and improve our skills with the feedback we received. 
 
 ## Team Member Contributions:
 
@@ -109,7 +103,7 @@ As an outcome, we got a great opportunity to work for a open source community, c
 - Nikita Bafna
 - Shivali Jejurkar
 
-All the team members were actively involved in the communication and development of the protocols. As it was a complex framework, each one of us equally divided our parts and were able to reach our goal. Links below will show you the commits made and the discussion with developer community.
+All the team members were actively involved in the communication and development of the protocols. As it was a complex framework, each one of us equally divided our parts and were able to reach our goal. The links below will show our commits and our discussion with the developer community.
 
 - Google drive : [Pull Request](https://github.com/apache/airavata-mft/pull/11)
 - One Drive    : [Discussion](https://www.mail-archive.com/dev@airavata.apache.org/msg12690.html), [Fork](https://github.com/aniruddhavpatil/airavata-mft/tree/develop)
