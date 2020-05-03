@@ -54,7 +54,7 @@ The communication links about this can be found here:
 
 ## Evaluation:
 
-* After the successful tests, we raised pull request to Apache Airavata : [Pull Request](https://github.com/apache/airavata-mft/pull/11)
+We did thorough testing of our modules implemented with other protocols for eg Google drive to S3, S3 to Google Drive, Google drive to Local, Local to Google drive, Google drive to Google drive etc. We have captured the results of our tests here.
 
 ## Conclusions and Outcomes
 
