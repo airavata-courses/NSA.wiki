@@ -93,7 +93,7 @@ We did thorough testing of our modules implemented with other protocols for eg G
 
 The test cases for GDrive transport can be found [here](https://github.com/nbafna04/airavata-mft/tree/testcases)
 
-Results of the test cases can be found [here](file:///home/shivali/Documents/finaladsmft/airavata-mft/Test%20Results%20-%20GDriveTransporTest.html) 
+Results of the test cases can be found [here](https://docs.google.com/document/d/1VPFjp8NJHm0S0RaeuUmeyCSexaFwcJQQj1866c6Jp4c/edit) 
 
 ## Conclusions and Outcomes
 
