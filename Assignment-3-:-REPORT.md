@@ -45,7 +45,7 @@ The communication links about this can be found here:
 * We created proto files for the Secret and Resource service.
 * We then build the stub files to extend support for Google drive to make gRPC communication with the API service.
 * We have documented how to set up a service account which will help users to get started for their accounts.
-    - Documentation : [Google Drive Transport setup for MFT](https://docs.google.com/document/d/1ql3megjxd_4_t9ID23se9Lb8NFpY83e175XHoKYpYdg/edit)
+    - Documentation : [Google Drive and Google Cloud Storage Transport setup for MFT](https://docs.google.com/document/d/1ql3megjxd_4_t9ID23se9Lb8NFpY83e175XHoKYpYdg/edit) 
     - Mail thread : [Google drive: MFT Transport Account setup Review](https://www.mail-archive.com/dev@airavata.apache.org/msg12733.html)
 
 ### 2. One Drive
