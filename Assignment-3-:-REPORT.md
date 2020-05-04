@@ -109,6 +109,6 @@ We were unable to emulate queries that MS Graph Explorer does in the timeframe o
 
 All the team members were actively involved in the communication and development of the protocols. As it was a complex framework, each one of us equally divided our parts and were able to reach our goal. The links below will show our commits and our discussion with the developer community.
 
-- Google drive : [Discussion](https://www.mail-archive.com/dev@airavata.apache.org/msg12664.html),[Pull Request](https://github.com/apache/airavata-mft/pull/11), [Fork](https://github.com/nbafna04/airavata-mft/commits/develop)
+- Google drive : [Discussion](https://www.mail-archive.com/dev@airavata.apache.org/msg12664.html), [Pull Request](https://github.com/apache/airavata-mft/pull/11), [Fork](https://github.com/nbafna04/airavata-mft/commits/develop)
 - One Drive    : [Discussion](https://www.mail-archive.com/dev@airavata.apache.org/msg12690.html), [Fork](https://github.com/aniruddhavpatil/airavata-mft/tree/develop)
 
