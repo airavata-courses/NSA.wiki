@@ -96,7 +96,7 @@ We were unable to emulate queries that MS Graph Explorer does in the timeframe o
 ## Conclusions and Outcomes
 
 - This project gave us a detailed understanding of architecture for Apache Airavata MFT. We also got to see how gRPC works and is used in the framework. 
-- With the knowledge we gained, we were able to implement Google Drive Protocol implementation which is currently under review by the Apache developer community.
+- With the knowledge we gained, we were able to implement the Google Drive Protocol which is currently under review by the Apache developer community.
 - We also did a lot of research on One drive API and all the details about it were shared with the community.
 - As an outcome, we got a great opportunity to work for an open-source community, communicate with like-minded developers and improve our skills with the feedback we received. 
 
