@@ -89,7 +89,7 @@ We were unable to emulate queries that MS Graph Explorer does in the timeframe o
 
 ## Evaluation:
 
-We did thorough testing of our modules implemented with other protocols for eg Google drive to S3, S3 to Google Drive, Google Drive to Local, Local to Google drive, Google drive to Google drive, etc. We have captured the results of our tests here.
+We did thorough testing of our modules implemented with other protocols for eg Google drive to S3, S3 to Google Drive, Google Drive to Local, Local to Google drive, Google drive to Google drive, etc. We have captured the results of our tests [here](https://docs.google.com/document/d/1HuMyWzw9stm0Vfa-pc3S_sgyyNnNA9ndzAyHAkX3RNE/edit?usp=sharing)
 
 ## Conclusions and Outcomes
 
